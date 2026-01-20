@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>プライバシーポリシー - Issue Analyzer</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            line-height: 1.6;
+        }
+        h1 {
+            color: #333;
+            border-bottom: 2px solid #4285f4;
+            padding-bottom: 10px;
+        }
+        h2 {
+            color: #555;
+            margin-top: 30px;
+        }
+        h3 {
+            color: #777;
+            margin-top: 20px;
+        }
+        ul {
+            margin: 10px 0;
+        }
+        p {
+            margin: 10px 0;
+        }
+    </style>
+</head>
+<body>
+    <h1>プライバシーポリシー</h1>
+    
+    <h2>Issue Analyzer Webhook</h2>
+    <p><strong>最終更新日:</strong> 2024年12月</p>
+    
+    <h2>1. 概要</h2>
+    <p>本サービス（「Issue Analyzer Webhook」）は、GPTsから生成された分析結果をGoogle Sheetsに自動送信するためのWebhook機能を提供しています。</p>
+    
+    <h2>2. 収集する情報</h2>
+    <p>本サービスは、以下の情報を収集・処理します：</p>
+    <ul>
+        <li><strong>分析結果データ:</strong> GPTsから生成された分析結果のJSONデータ
+            <ul>
+                <li>仮説情報（summary, details）</li>
+                <li>MECE課題構造（category, title, phenomena, lacks）</li>
+                <li>根本課題（core_issue）</li>
+                <li>不足チェックリスト（lack_checklist）</li>
+                <li>Issue一覧（issue_id, issue）</li>
+            </ul>
+        </li>
+    </ul>
+    
+    <h2>3. データの使用目的</h2>
+    <p>収集したデータは、以下の目的でのみ使用されます：</p>
+    <ul>
+        <li>Google Sheetsでの分析結果の表示と管理</li>
+        <li>Issueの自動評価と優先度判定</li>
+        <li>Master_Issue_Mapシートへの集約と表示</li>
+    </ul>
+    
+    <h2>4. データの保存と管理</h2>
+    <ul>
+        <li>データはGoogle Sheetsに保存されます</li>
+        <li>データの保存先は、Webhook URLを設定したユーザーが所有するGoogle Sheetsです</li>
+        <li>ユーザーがスプレッドシートを削除した場合、すべてのデータは削除されます</li>
+        <li>データのバックアップは、ユーザーが各自で管理してください</li>
+    </ul>
+    
+    <h2>5. データの共有</h2>
+    <ul>
+        <li>データは、スプレッドシートの所有者および共有設定で許可されたユーザーのみがアクセスできます</li>
+        <li>第三者へのデータ提供は行いません</li>
+        <li>Googleのサービス（Google Sheets、Google Apps Script）の利用規約が適用されます</li>
+    </ul>
+    
+    <h2>6. セキュリティ</h2>
+    <ul>
+        <li>Webhook URLは「アクセスできるユーザー: 全員」で公開されていますが、URLを知っている人のみがアクセス可能です</li>
+        <li>機密情報を含むデータを送信する場合は、URLの管理にご注意ください</li>
+        <li>Google Apps ScriptとGoogle Sheetsの標準的なセキュリティ機能が適用されます</li>
+    </ul>
+    
+    <h2>7. データの削除</h2>
+    <ul>
+        <li>データの削除を希望する場合は、スプレッドシートから該当データを削除してください</li>
+        <li>スプレッドシートを削除した場合、すべてのデータは削除されます</li>
+    </ul>
+    
+    <h2>8. 免責事項</h2>
+    <ul>
+        <li>本サービスは、Google SheetsとGoogle Apps Scriptの機能を使用しています</li>
+        <li>Googleのサービスの停止や仕様変更により、本サービスが利用できなくなる可能性があります</li>
+        <li>データの損失や誤りについて、当サービス提供者は責任を負いません</li>
+    </ul>
+    
+    <h2>9. プライバシーポリシーの変更</h2>
+    <p>本プライバシーポリシーは、予告なく変更される場合があります。変更後のプライバシーポリシーは、本ページに掲載された時点で効力を生じます。</p>
+    
+    <h2>10. お問い合わせ</h2>
+    <p>プライバシーに関するお問い合わせやご質問は、スプレッドシートの所有者にお問い合わせください。</p>
+    
+    <hr>
+    <p><small>このプライバシーポリシーは、Issue Analyzer Webhookサービスに適用されます。</small></p>
+</body>
+</html>
